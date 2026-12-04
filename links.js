@@ -1,0 +1,38 @@
+/* ============================================================
+   KODIMETRAA – EDIT YOUR LINKS HERE (only this file)
+   ------------------------------------------------------------
+   url      : where the card opens
+   external : true  = opens in a new tab (other websites)
+              false = opens in the same tab (pages inside this site)
+   icon     : calendar | hen | doctor | book
+   ============================================================ */
+window.KODIMETRAA_SERVICES = [
+  {
+    title: "Panchangam",
+    subtitle: "Daily Panchangam",
+    url: "https://panchangam-f4t0.onrender.com",
+    external: true,
+    icon: "calendar"
+  },
+  {
+    title: "AI Hen Finder",
+    subtitle: "Identify your hen",
+    url: "https://hen-kqkc.onrender.com",
+    external: true,
+    icon: "hen"
+  },
+  {
+    title: "AI Hen Doctor",
+    subtitle: "AI-powered assistance",
+    url: "https://ai-hen-doctor.onrender.com",
+    external: true,
+    icon: "doctor"
+  },
+  {
+    title: "Kukatioshastram",
+    subtitle: "Read the traditional book",
+    url: "book.html",
+    external: false,
+    icon: "book"
+  }
+];
