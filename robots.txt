@@ -1,0 +1,6 @@
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://kodimitra-1.onrender.com/sitemap.xml
