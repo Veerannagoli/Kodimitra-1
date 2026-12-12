@@ -10,21 +10,21 @@ window.KODIMETRAA_SERVICES = [
   {
     title: "Panchangam",
     subtitle: "Daily Panchangam",
-    url: "https://panchangam-f4t0.onrender.com",
+    url: "https://panchangam-wdr5.onrender.com",
     external: true,
     icon: "calendar"
   },
   {
     title: "AI Hen Finder",
     subtitle: "Identify your hen",
-    url: "https://hen-kqkc.onrender.com",
+    url: "https://hen-colour-identification.onrender.com",
     external: true,
     icon: "hen"
   },
   {
     title: "AI Hen Doctor",
     subtitle: "AI-powered assistance",
-    url: "https://ai-hen-doctor.onrender.com",
+    url: "https://ai-hen-doctor-baiw.onrender.com",
     external: true,
     icon: "doctor"
   },
