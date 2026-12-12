@@ -120,3 +120,26 @@ h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp
 }
 /* Phone in landscape: shorter hero */
 @media (max-height: 480px) and (orientation: landscape) { .hero { min-height: auto; } }
+
+/* ---------- Helpful, visible homepage SEO content ---------- */
+.seo-content {
+  width: min(900px, 100%);
+  margin: 54px auto 20px;
+  padding: 28px 24px;
+  text-align: left;
+  color: #514448;
+  line-height: 1.8;
+  border-top: 1px solid #eadbb9;
+}
+.seo-content h2 {
+  margin: 25px 0 8px;
+  color: var(--maroon);
+  font: 700 21px/1.4 Georgia, serif;
+}
+.seo-content h2:first-child { margin-top: 0; }
+.seo-content p { margin: 0 0 17px; font-size: 14px; }
+@media (max-width: 600px) {
+  .seo-content { margin-top: 38px; padding: 23px 4px; }
+  .seo-content h2 { font-size: 19px; }
+  .seo-content p { font-size: 13.5px; }
+}

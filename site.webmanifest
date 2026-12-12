@@ -1,0 +1,19 @@
+{
+  "name": "Kodimetraa",
+  "short_name": "Kodimetraa",
+  "description": "Panchangam, AI Hen Finder, AI Hen Doctor and Kukatioshastram.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#510b18",
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "/assets/kodimetraa-logo.webp",
+      "sizes": "any",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}

@@ -31,8 +31,8 @@ window.KODIMETRAA_SERVICES = [
   {
     title: "Kukatioshastram",
     subtitle: "Read the traditional book",
-    url: "https://kukatioshastram.onrender.com",
-    external: true,
+    url: "/book.html",
+    external: false,
     icon: "book"
   }
 ];

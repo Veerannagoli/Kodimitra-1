@@ -7,7 +7,7 @@
   };
   var grid = document.getElementById('service-grid');
   var list = window.KODIMETRAA_SERVICES || [];
-  list.forEach(function (s) {
+  // Rebuild the cards from links.js; the initial HTML also contains crawlable fallback links.\n  if (grid) grid.innerHTML = '';\n  list.forEach(function (s) {
     var a = document.createElement('a');
     a.className = 'service-card';
     a.href = s.url;
