@@ -7,19 +7,25 @@
   };
   var grid = document.getElementById('service-grid');
   var list = window.KODIMETRAA_SERVICES || [];
-  // Rebuild the cards from links.js; the initial HTML also contains crawlable fallback links.\n  if (grid) grid.innerHTML = '';\n  list.forEach(function (s) {
-    var a = document.createElement('a');
-    a.className = 'service-card';
-    a.href = s.url;
-    if (s.external) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
-    a.innerHTML =
-      '<span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[s.icon] || ICONS.book) + '</svg></span>' +
-      '<span class="card-title"></span><span class="card-subtitle"></span>' +
-      '<span class="card-arrow" aria-hidden="true">' + (s.external ? '↗' : '→') + '</span>';
-    a.querySelector('.card-title').textContent = s.title;
-    a.querySelector('.card-subtitle').textContent = s.subtitle;
-    grid.appendChild(a);
-  });
+
+  // Rebuild the cards from links.js (the HTML already has the same 4 cards as a fallback).
+  if (grid && list.length) {
+    grid.innerHTML = '';
+    list.forEach(function (s) {
+      var a = document.createElement('a');
+      a.className = 'service-card';
+      a.href = s.url;
+      if (s.external) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+      a.innerHTML =
+        '<span class="card-icon"><svg viewBox="0 0 24 24" aria-hidden="true">' + (ICONS[s.icon] || ICONS.book) + '</svg></span>' +
+        '<span class="card-title"></span><span class="card-subtitle"></span>' +
+        '<span class="card-arrow" aria-hidden="true">' + (s.external ? '↗' : '→') + '</span>';
+      a.querySelector('.card-title').textContent = s.title;
+      a.querySelector('.card-subtitle').textContent = s.subtitle;
+      grid.appendChild(a);
+    });
+  }
+
   var y = document.getElementById('year');
   if (y) y.textContent = new Date().getFullYear();
 })();
