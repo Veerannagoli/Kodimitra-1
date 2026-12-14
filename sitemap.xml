@@ -3,9 +3,27 @@
   <url>
     <loc>https://kodimitra-1.onrender.com/</loc>
     <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://kodimitra-1.onrender.com/book.html</loc>
+    <loc>https://kodimitra-1.onrender.com/hen-identification.html</loc>
     <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kodimitra-1.onrender.com/hen-doctor.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kodimitra-1.onrender.com/panchangam.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kodimitra-1.onrender.com/kukatioshastram.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <priority>0.8</priority>
   </url>
 </urlset>

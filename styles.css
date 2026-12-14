@@ -120,3 +120,26 @@ h1 { margin: 0; font-family: Georgia, "Times New Roman", serif; font-size: clamp
 }
 /* Phone in landscape: shorter hero */
 @media (max-height: 480px) and (orientation: landscape) { .hero { min-height: auto; } }
+
+/* ---------- Search-engine text (visually hidden, layout unchanged) ---------- */
+.seo-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- Info pages and footer links ---------- */
+.info-main h2{margin:1.6rem 0 .4rem;font-size:1.25rem}
+.info-main h3{margin:1rem 0 .2rem;font-size:1.02rem}
+.info-main p{line-height:1.7;max-width:70ch}
+.info-nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:center;margin:1.6rem 0 .6rem;font-size:.85rem}
+.info-nav a{color:inherit;opacity:.8;text-decoration:none;border-bottom:1px solid currentColor}
+.info-nav a:hover{opacity:1}
+.info-main h1{color:#510b18;font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:.2rem 0 1rem}
+.info-main h2,.info-main h3{color:#3a0a12}
+.footer-nav{margin:.8rem 0 .4rem}
+.footer-nav a{color:#6b4a2b}
